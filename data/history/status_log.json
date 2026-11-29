@@ -1979,5 +1979,124 @@
   "genre": "lo-fi-house",
   "name": "Lo-Fi House",
   "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "rising",
+  "genre": "deep-house",
+  "name": "Deep House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "stable",
+  "genre": "progressive-house",
+  "name": "Progressive House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "emerging",
+  "genre": "organic-house",
+  "name": "Organic House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "declining",
+  "genre": "funky-house",
+  "name": "Funky House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "rising",
+  "genre": "french-house",
+  "name": "French House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "rising",
+  "genre": "afro-tech",
+  "name": "Afro Tech",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "stable",
+  "genre": "techno",
+  "name": "Techno",
+  "to": "rising"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "stable",
+  "genre": "jungle",
+  "name": "Jungle",
+  "to": "rising"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "stable",
+  "genre": "uk-garage",
+  "name": "UK Garage",
+  "to": "declining"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "rising",
+  "genre": "two-step",
+  "name": "2-Step Garage",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "rising",
+  "genre": "future-garage",
+  "name": "Future Garage",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "stable",
+  "genre": "trap-edm",
+  "name": "Trap (EDM)",
+  "to": "declining"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "declining",
+  "genre": "happy-hardcore",
+  "name": "Happy Hardcore",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "stable",
+  "genre": "hard-bounce",
+  "name": "Hard Bounce",
+  "to": "rising"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "rising",
+  "genre": "nu-disco",
+  "name": "Nu-Disco",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "rising",
+  "genre": "indie-dance",
+  "name": "Indie Dance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-29",
+  "from": "declining",
+  "genre": "gqom",
+  "name": "Gqom",
+  "to": "stable"
  }
 ]

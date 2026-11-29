@@ -2,14 +2,14 @@
  "counts": {
   "genres": 114,
   "news": 25,
-  "releases": 356,
+  "releases": 385,
   "tracks": 1158
  },
- "data_date": "2026-11-28",
+ "data_date": "2026-11-29",
  "demo": false,
  "errors": [],
- "generated_at": "2026-11-28T13:28:48Z",
- "history_days_max": 387,
+ "generated_at": "2026-11-29T13:45:12Z",
+ "history_days_max": 388,
  "notes": [
   "Melodic House: статья «Progressive house» уже занята жанром Progressive House — тренд не считается",
   "Bass House: нет отдельной статьи в Wikipedia — тренд не считается",
