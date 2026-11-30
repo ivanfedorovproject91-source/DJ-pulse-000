@@ -2098,5 +2098,124 @@
   "genre": "gqom",
   "name": "Gqom",
   "to": "stable"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "future-house",
+  "name": "Future House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "jackin-house",
+  "name": "Jackin House",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "rising",
+  "genre": "techno",
+  "name": "Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "melodic-techno",
+  "name": "Melodic Techno",
+  "to": "declining"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "dub-techno",
+  "name": "Dub Techno",
+  "to": "rising"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "acid-techno",
+  "name": "Acid Techno",
+  "to": "declining"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "declining",
+  "genre": "trance",
+  "name": "Trance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "emerging",
+  "genre": "neurofunk",
+  "name": "Neurofunk",
+  "to": "rising"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "declining",
+  "genre": "uk-garage",
+  "name": "UK Garage",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "declining",
+  "genre": "grime",
+  "name": "Grime",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "declining",
+  "genre": "trap-edm",
+  "name": "Trap (EDM)",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "declining",
+  "genre": "speed-garage",
+  "name": "Speed Garage",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "frenchcore",
+  "name": "Frenchcore",
+  "to": "declining"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "declining",
+  "genre": "disco",
+  "name": "Disco",
+  "to": "stable"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "nu-disco",
+  "name": "Nu-Disco",
+  "to": "rising"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "eurodance",
+  "name": "Eurodance",
+  "to": "declining"
+ },
+ {
+  "date": "2026-11-30",
+  "from": "stable",
+  "genre": "gqom",
+  "name": "Gqom",
+  "to": "declining"
  }
 ]
