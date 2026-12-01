@@ -2217,5 +2217,110 @@
   "genre": "gqom",
   "name": "Gqom",
   "to": "declining"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "declining",
+  "genre": "progressive-house",
+  "name": "Progressive House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "stable",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "stable",
+  "genre": "afro-tech",
+  "name": "Afro Tech",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "stable",
+  "genre": "industrial-techno",
+  "name": "Industrial Techno",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "rising",
+  "genre": "dub-techno",
+  "name": "Dub Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "declining",
+  "genre": "acid-techno",
+  "name": "Acid Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "declining",
+  "genre": "psytrance",
+  "name": "Psytrance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "declining",
+  "genre": "goa-trance",
+  "name": "Goa Trance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "stable",
+  "genre": "trap-edm",
+  "name": "Trap (EDM)",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "rising",
+  "genre": "techstep",
+  "name": "Techstep",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "stable",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "stable",
+  "genre": "hands-up",
+  "name": "Hands Up",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "rising",
+  "genre": "nu-disco",
+  "name": "Nu-Disco",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "declining",
+  "genre": "eurodance",
+  "name": "Eurodance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-01",
+  "from": "declining",
+  "genre": "gqom",
+  "name": "Gqom",
+  "to": "stable"
  }
 ]
