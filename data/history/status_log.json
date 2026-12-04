@@ -2532,5 +2532,117 @@
   "genre": "phonk",
   "name": "Phonk",
   "to": "stable"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "organic-house",
+  "name": "Organic House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "electro-house",
+  "name": "Electro House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "declining",
+  "genre": "future-house",
+  "name": "Future House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "declining",
+  "genre": "tribal-house",
+  "name": "Tribal House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "declining",
+  "genre": "acid-techno",
+  "name": "Acid Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "rising",
+  "genre": "neurofunk",
+  "name": "Neurofunk",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "declining",
+  "genre": "uk-garage",
+  "name": "UK Garage",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "trap-edm",
+  "name": "Trap (EDM)",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "techstep",
+  "name": "Techstep",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "nu-disco",
+  "name": "Nu-Disco",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "rising",
+  "genre": "italo-dance",
+  "name": "Italo Dance",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "idm",
+  "name": "IDM",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "glitch",
+  "name": "Glitch",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-04",
+  "from": "stable",
+  "genre": "hyperpop",
+  "name": "Hyperpop",
+  "to": "rising"
  }
 ]
