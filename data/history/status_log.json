@@ -2770,5 +2770,61 @@
   "genre": "indie-dance",
   "name": "Indie Dance",
   "to": "rising"
+ },
+ {
+  "date": "2026-12-06",
+  "from": "stable",
+  "genre": "french-house",
+  "name": "French House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-06",
+  "from": "rising",
+  "genre": "brazilian-bass",
+  "name": "Brazilian Bass",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-06",
+  "from": "stable",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-06",
+  "from": "stable",
+  "genre": "hardstyle",
+  "name": "Hardstyle",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-06",
+  "from": "rising",
+  "genre": "happy-hardcore",
+  "name": "Happy Hardcore",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-06",
+  "from": "stable",
+  "genre": "balearic",
+  "name": "Balearic Beat",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-06",
+  "from": "stable",
+  "genre": "glitch",
+  "name": "Glitch",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-06",
+  "from": "rising",
+  "genre": "gqom",
+  "name": "Gqom",
+  "to": "emerging"
  }
 ]
