@@ -15,29 +15,29 @@
   "status": "ok"
  },
  "musicbrainz": {
-  "last_attempt": "2026-12-06T20:41:28Z",
-  "last_success": "2026-12-06T20:41:28Z",
+  "last_attempt": "2026-12-07T08:24:36Z",
+  "last_success": "2026-12-07T08:24:36Z",
   "message": null,
-  "releases": 502,
+  "releases": 504,
   "status": "ok"
  },
  "rss:attack": {
-  "last_attempt": "2026-12-06T20:36:31Z",
-  "last_success": "2026-12-06T20:36:31Z",
+  "last_attempt": "2026-12-07T08:21:42Z",
+  "last_success": "2026-12-07T08:21:42Z",
   "message": null,
   "name": "Attack Magazine",
   "status": "ok"
  },
  "rss:djmag": {
-  "last_attempt": "2026-12-06T20:36:31Z",
-  "last_success": "2026-12-06T20:36:31Z",
+  "last_attempt": "2026-12-07T08:21:42Z",
+  "last_success": "2026-12-07T08:21:42Z",
   "message": null,
   "name": "DJ Mag",
   "status": "ok"
  },
  "rss:mixmag": {
-  "last_attempt": "2026-12-06T20:36:31Z",
-  "last_success": "2026-12-06T20:36:31Z",
+  "last_attempt": "2026-12-07T08:21:42Z",
+  "last_success": "2026-12-07T08:21:42Z",
   "message": null,
   "name": "Mixmag",
   "status": "ok"
