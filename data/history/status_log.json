@@ -2826,5 +2826,131 @@
   "genre": "gqom",
   "name": "Gqom",
   "to": "emerging"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "stable",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "rising",
+  "genre": "electro-house",
+  "name": "Electro House",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "declining",
+  "genre": "future-house",
+  "name": "Future House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "declining",
+  "genre": "afro-tech",
+  "name": "Afro Tech",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "declining",
+  "genre": "melodic-techno",
+  "name": "Melodic Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "declining",
+  "genre": "industrial-techno",
+  "name": "Industrial Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "rising",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "rising",
+  "genre": "neurofunk",
+  "name": "Neurofunk",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "rising",
+  "genre": "jungle",
+  "name": "Jungle",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "stable",
+  "genre": "speed-garage",
+  "name": "Speed Garage",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "stable",
+  "genre": "hardcore",
+  "name": "Hardcore / Gabber",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "stable",
+  "genre": "happy-hardcore",
+  "name": "Happy Hardcore",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "stable",
+  "genre": "frenchcore",
+  "name": "Frenchcore",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "rising",
+  "genre": "hard-bounce",
+  "name": "Hard Bounce",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "declining",
+  "genre": "electro",
+  "name": "Electro",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "rising",
+  "genre": "glitch",
+  "name": "Glitch",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "stable",
+  "genre": "lo-fi-house",
+  "name": "Lo-Fi House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-07",
+  "from": "stable",
+  "genre": "phonk",
+  "name": "Phonk",
+  "to": "rising"
  }
 ]
