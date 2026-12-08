@@ -2952,5 +2952,124 @@
   "genre": "phonk",
   "name": "Phonk",
   "to": "rising"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "organic-house",
+  "name": "Organic House",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "emerging",
+  "genre": "electro-house",
+  "name": "Electro House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "stable",
+  "genre": "tribal-house",
+  "name": "Tribal House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "french-house",
+  "name": "French House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "stable",
+  "genre": "jackin-house",
+  "name": "Jackin House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "declining",
+  "genre": "detroit-techno",
+  "name": "Detroit Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "stable",
+  "genre": "schranz",
+  "name": "Schranz",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "stable",
+  "genre": "ebm",
+  "name": "EBM / Dark Electro",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "stable",
+  "genre": "hard-trance",
+  "name": "Hard Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "emerging",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "techstep",
+  "name": "Techstep",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "hardcore",
+  "name": "Hardcore / Gabber",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "frenchcore",
+  "name": "Frenchcore",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "hands-up",
+  "name": "Hands Up",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "balearic",
+  "name": "Balearic Beat",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-08",
+  "from": "rising",
+  "genre": "indie-dance",
+  "name": "Indie Dance",
+  "to": "stable"
  }
 ]
