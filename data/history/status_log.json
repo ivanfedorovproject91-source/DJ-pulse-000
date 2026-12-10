@@ -1,96 +1,5 @@
 [
  {
-  "date": "2026-11-09",
-  "from": "stable",
-  "genre": "tribal-house",
-  "name": "Tribal House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-09",
-  "from": "rising",
-  "genre": "jackin-house",
-  "name": "Jackin House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-09",
-  "from": "declining",
-  "genre": "melodic-techno",
-  "name": "Melodic Techno",
-  "to": "stable"
- },
- {
-  "date": "2026-11-09",
-  "from": "declining",
-  "genre": "tech-trance",
-  "name": "Tech Trance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-09",
-  "from": "rising",
-  "genre": "dream-trance",
-  "name": "Dream Trance",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-09",
-  "from": "stable",
-  "genre": "liquid-funk",
-  "name": "Liquid Funk",
-  "to": "rising"
- },
- {
-  "date": "2026-11-09",
-  "from": "stable",
-  "genre": "grime",
-  "name": "Grime",
-  "to": "rising"
- },
- {
-  "date": "2026-11-09",
-  "from": "declining",
-  "genre": "trap-edm",
-  "name": "Trap (EDM)",
-  "to": "stable"
- },
- {
-  "date": "2026-11-09",
-  "from": "stable",
-  "genre": "hardcore",
-  "name": "Hardcore / Gabber",
-  "to": "rising"
- },
- {
-  "date": "2026-11-09",
-  "from": "declining",
-  "genre": "italo-disco",
-  "name": "Italo Disco",
-  "to": "stable"
- },
- {
-  "date": "2026-11-09",
-  "from": "rising",
-  "genre": "electro",
-  "name": "Electro",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-09",
-  "from": "stable",
-  "genre": "balearic",
-  "name": "Balearic Beat",
-  "to": "rising"
- },
- {
-  "date": "2026-11-09",
-  "from": "declining",
-  "genre": "gqom",
-  "name": "Gqom",
-  "to": "stable"
- },
- {
   "date": "2026-11-10",
   "from": "emerging",
   "genre": "chicago-house",
@@ -3127,5 +3036,110 @@
   "genre": "phonk",
   "name": "Phonk",
   "to": "stable"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "rising",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "rising",
+  "genre": "funky-house",
+  "name": "Funky House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "rising",
+  "genre": "ebm",
+  "name": "EBM / Dark Electro",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "stable",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "emerging",
+  "genre": "two-step",
+  "name": "2-Step Garage",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "emerging",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "rising",
+  "genre": "happy-hardcore",
+  "name": "Happy Hardcore",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "stable",
+  "genre": "frenchcore",
+  "name": "Frenchcore",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "stable",
+  "genre": "hands-up",
+  "name": "Hands Up",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "stable",
+  "genre": "balearic",
+  "name": "Balearic Beat",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "emerging",
+  "genre": "italo-dance",
+  "name": "Italo Dance",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "rising",
+  "genre": "downtempo",
+  "name": "Downtempo",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "rising",
+  "genre": "chillout",
+  "name": "Chillout",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "stable",
+  "genre": "leftfield",
+  "name": "Leftfield",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-10",
+  "from": "emerging",
+  "genre": "gqom",
+  "name": "Gqom",
+  "to": "rising"
  }
 ]
