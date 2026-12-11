@@ -1,152 +1,5 @@
 [
  {
-  "date": "2026-11-10",
-  "from": "emerging",
-  "genre": "chicago-house",
-  "name": "Chicago House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-10",
-  "from": "stable",
-  "genre": "electro-house",
-  "name": "Electro House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-10",
-  "from": "stable",
-  "genre": "future-house",
-  "name": "Future House",
-  "to": "declining"
- },
- {
-  "date": "2026-11-10",
-  "from": "rising",
-  "genre": "tribal-house",
-  "name": "Tribal House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "stable",
-  "genre": "big-room-house",
-  "name": "Big Room House",
-  "to": "declining"
- },
- {
-  "date": "2026-11-10",
-  "from": "stable",
-  "genre": "latin-house",
-  "name": "Latin House",
-  "to": "declining"
- },
- {
-  "date": "2026-11-10",
-  "from": "rising",
-  "genre": "slap-house",
-  "name": "Slap House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "stable",
-  "genre": "jackin-house",
-  "name": "Jackin House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-10",
-  "from": "rising",
-  "genre": "detroit-techno",
-  "name": "Detroit Techno",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "emerging",
-  "genre": "dub-techno",
-  "name": "Dub Techno",
-  "to": "rising"
- },
- {
-  "date": "2026-11-10",
-  "from": "stable",
-  "genre": "tech-trance",
-  "name": "Tech Trance",
-  "to": "rising"
- },
- {
-  "date": "2026-11-10",
-  "from": "emerging",
-  "genre": "dream-trance",
-  "name": "Dream Trance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "declining",
-  "genre": "speed-garage",
-  "name": "Speed Garage",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "rising",
-  "genre": "hands-up",
-  "name": "Hands Up",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-10",
-  "from": "emerging",
-  "genre": "electro",
-  "name": "Electro",
-  "to": "rising"
- },
- {
-  "date": "2026-11-10",
-  "from": "rising",
-  "genre": "balearic",
-  "name": "Balearic Beat",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "declining",
-  "genre": "downtempo",
-  "name": "Downtempo",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "declining",
-  "genre": "idm",
-  "name": "IDM",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "declining",
-  "genre": "lo-fi-house",
-  "name": "Lo-Fi House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-10",
-  "from": "stable",
-  "genre": "leftfield",
-  "name": "Leftfield",
-  "to": "declining"
- },
- {
-  "date": "2026-11-10",
-  "from": "declining",
-  "genre": "amapiano",
-  "name": "Amapiano",
-  "to": "stable"
- },
- {
   "date": "2026-11-11",
   "from": "rising",
   "genre": "chicago-house",
@@ -3141,5 +2994,145 @@
   "genre": "gqom",
   "name": "Gqom",
   "to": "rising"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "emerging",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "stable",
+  "genre": "chicago-house",
+  "name": "Chicago House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "electro-house",
+  "name": "Electro House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "stable",
+  "genre": "industrial-techno",
+  "name": "Industrial Techno",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "stable",
+  "genre": "hard-trance",
+  "name": "Hard Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "emerging",
+  "genre": "liquid-funk",
+  "name": "Liquid Funk",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "stable",
+  "genre": "neurofunk",
+  "name": "Neurofunk",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "stable",
+  "genre": "grime",
+  "name": "Grime",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "techstep",
+  "name": "Techstep",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "nu-disco",
+  "name": "Nu-Disco",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "stable",
+  "genre": "italo-disco",
+  "name": "Italo Disco",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "italo-dance",
+  "name": "Italo Dance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "emerging",
+  "genre": "downtempo",
+  "name": "Downtempo",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "electronica",
+  "name": "Electronica",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "idm",
+  "name": "IDM",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "stable",
+  "genre": "chillout",
+  "name": "Chillout",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "leftfield",
+  "name": "Leftfield",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-11",
+  "from": "rising",
+  "genre": "amapiano",
+  "name": "Amapiano",
+  "to": "stable"
  }
 ]
