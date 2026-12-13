@@ -15,44 +15,44 @@
   "status": "ok"
  },
  "musicbrainz": {
-  "last_attempt": "2026-12-13T04:36:27Z",
-  "last_success": "2026-12-13T04:36:27Z",
+  "last_attempt": "2026-12-13T19:26:39Z",
+  "last_success": "2026-12-13T19:26:39Z",
   "message": null,
-  "releases": 488,
+  "releases": 429,
   "status": "ok"
  },
  "rss:attack": {
-  "last_attempt": "2026-12-13T04:32:35Z",
-  "last_success": "2026-12-13T04:32:35Z",
+  "last_attempt": "2026-12-13T19:26:47Z",
+  "last_success": "2026-12-13T19:26:47Z",
   "message": null,
   "name": "Attack Magazine",
   "status": "ok"
  },
  "rss:djmag": {
-  "last_attempt": "2026-12-13T04:32:34Z",
-  "last_success": "2026-12-13T04:32:34Z",
+  "last_attempt": "2026-12-13T19:26:47Z",
+  "last_success": "2026-12-13T19:26:47Z",
   "message": null,
   "name": "DJ Mag",
   "status": "ok"
  },
  "rss:mixmag": {
-  "last_attempt": "2026-12-13T04:32:34Z",
-  "last_success": "2026-12-13T04:32:34Z",
+  "last_attempt": "2026-12-13T19:26:47Z",
+  "last_success": "2026-12-13T19:26:47Z",
   "message": null,
   "name": "Mixmag",
   "status": "ok"
  },
  "ticketmaster": {
   "events": 300,
-  "last_attempt": "2026-12-12T20:00:45Z",
-  "last_success": "2026-12-12T20:00:45Z",
+  "last_attempt": "2026-12-13T19:26:46Z",
+  "last_success": "2026-12-13T19:26:46Z",
   "message": null,
   "status": "ok"
  },
  "wikipedia": {
   "genres_loaded": 86,
-  "last_attempt": "2026-12-12T19:55:54Z",
-  "last_success": "2026-12-12T19:55:54Z",
+  "last_attempt": "2026-12-13T19:21:36Z",
+  "last_success": "2026-12-13T19:21:36Z",
   "message": null,
   "status": "ok"
  }

@@ -1,89 +1,5 @@
 [
  {
-  "date": "2026-11-12",
-  "from": "declining",
-  "genre": "future-house",
-  "name": "Future House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-12",
-  "from": "rising",
-  "genre": "tribal-house",
-  "name": "Tribal House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-12",
-  "from": "stable",
-  "genre": "minimal-house",
-  "name": "Minimal House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-12",
-  "from": "declining",
-  "genre": "afro-tech",
-  "name": "Afro Tech",
-  "to": "stable"
- },
- {
-  "date": "2026-11-12",
-  "from": "declining",
-  "genre": "psytrance",
-  "name": "Psytrance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-12",
-  "from": "stable",
-  "genre": "goa-trance",
-  "name": "Goa Trance",
-  "to": "declining"
- },
- {
-  "date": "2026-11-12",
-  "from": "stable",
-  "genre": "two-step",
-  "name": "2-Step Garage",
-  "to": "rising"
- },
- {
-  "date": "2026-11-12",
-  "from": "stable",
-  "genre": "techstep",
-  "name": "Techstep",
-  "to": "declining"
- },
- {
-  "date": "2026-11-12",
-  "from": "declining",
-  "genre": "frenchcore",
-  "name": "Frenchcore",
-  "to": "stable"
- },
- {
-  "date": "2026-11-12",
-  "from": "rising",
-  "genre": "hands-up",
-  "name": "Hands Up",
-  "to": "stable"
- },
- {
-  "date": "2026-11-12",
-  "from": "rising",
-  "genre": "synthwave",
-  "name": "Synthwave",
-  "to": "stable"
- },
- {
-  "date": "2026-11-12",
-  "from": "declining",
-  "genre": "hyperpop",
-  "name": "Hyperpop",
-  "to": "stable"
- },
- {
   "date": "2026-11-13",
   "from": "stable",
   "genre": "garage-house",
@@ -3141,5 +3057,96 @@
   "genre": "hyperpop",
   "name": "Hyperpop",
   "to": "stable"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "stable",
+  "genre": "deep-house",
+  "name": "Deep House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "stable",
+  "genre": "organic-house",
+  "name": "Organic House",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "rising",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "stable",
+  "genre": "future-house",
+  "name": "Future House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "rising",
+  "genre": "industrial-techno",
+  "name": "Industrial Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "rising",
+  "genre": "hard-trance",
+  "name": "Hard Trance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "rising",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "stable",
+  "genre": "jungle",
+  "name": "Jungle",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "declining",
+  "genre": "italo-disco",
+  "name": "Italo Disco",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "stable",
+  "genre": "electro",
+  "name": "Electro",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "rising",
+  "genre": "electroclash",
+  "name": "Electroclash",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "rising",
+  "genre": "balearic",
+  "name": "Balearic Beat",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-13",
+  "from": "stable",
+  "genre": "phonk",
+  "name": "Phonk",
+  "to": "declining"
  }
 ]
