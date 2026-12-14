@@ -1,26 +1,5 @@
 [
  {
-  "date": "2026-11-13",
-  "from": "stable",
-  "genre": "garage-house",
-  "name": "Garage House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-13",
-  "from": "stable",
-  "genre": "afro-tech",
-  "name": "Afro Tech",
-  "to": "declining"
- },
- {
-  "date": "2026-11-13",
-  "from": "stable",
-  "genre": "tech-trance",
-  "name": "Tech Trance",
-  "to": "rising"
- },
- {
   "date": "2026-11-14",
   "from": "rising",
   "genre": "electro-house",
@@ -3147,6 +3126,90 @@
   "from": "stable",
   "genre": "phonk",
   "name": "Phonk",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "emerging",
+  "genre": "organic-house",
+  "name": "Organic House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "stable",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "declining",
+  "genre": "slap-house",
+  "name": "Slap House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "stable",
+  "genre": "minimal-house",
+  "name": "Minimal House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "declining",
+  "genre": "jackin-house",
+  "name": "Jackin House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "declining",
+  "genre": "psytrance",
+  "name": "Psytrance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "stable",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "declining",
+  "genre": "neurofunk",
+  "name": "Neurofunk",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "stable",
+  "genre": "frenchcore",
+  "name": "Frenchcore",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "rising",
+  "genre": "vaporwave",
+  "name": "Vaporwave",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "stable",
+  "genre": "trip-hop",
+  "name": "Trip Hop",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "stable",
+  "genre": "baile-funk",
+  "name": "Baile Funk",
   "to": "declining"
  }
 ]
