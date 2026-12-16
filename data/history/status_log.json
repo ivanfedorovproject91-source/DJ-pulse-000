@@ -3022,5 +3022,26 @@
   "genre": "indie-dance",
   "name": "Indie Dance",
   "to": "stable"
+ },
+ {
+  "date": "2026-12-16",
+  "from": "declining",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-16",
+  "from": "declining",
+  "genre": "minimal-house",
+  "name": "Minimal House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-16",
+  "from": "declining",
+  "genre": "electro",
+  "name": "Electro",
+  "to": "stable"
  }
 ]
