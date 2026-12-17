@@ -1,82 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "from": "rising",
-  "genre": "future-house",
-  "name": "Future House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-16",
-  "from": "declining",
-  "genre": "funky-house",
-  "name": "Funky House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-16",
-  "from": "stable",
-  "genre": "schranz",
-  "name": "Schranz",
-  "to": "declining"
- },
- {
-  "date": "2026-11-16",
-  "from": "rising",
-  "genre": "tech-trance",
-  "name": "Tech Trance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-16",
-  "from": "rising",
-  "genre": "grime",
-  "name": "Grime",
-  "to": "stable"
- },
- {
-  "date": "2026-11-16",
-  "from": "declining",
-  "genre": "uk-bass",
-  "name": "UK Bass",
-  "to": "stable"
- },
- {
-  "date": "2026-11-16",
-  "from": "stable",
-  "genre": "frenchcore",
-  "name": "Frenchcore",
-  "to": "rising"
- },
- {
-  "date": "2026-11-16",
-  "from": "rising",
-  "genre": "hands-up",
-  "name": "Hands Up",
-  "to": "stable"
- },
- {
-  "date": "2026-11-16",
-  "from": "declining",
-  "genre": "italo-disco",
-  "name": "Italo Disco",
-  "to": "stable"
- },
- {
-  "date": "2026-11-16",
-  "from": "stable",
-  "genre": "chillout",
-  "name": "Chillout",
-  "to": "declining"
- },
- {
-  "date": "2026-11-16",
-  "from": "declining",
-  "genre": "glitch",
-  "name": "Glitch",
-  "to": "stable"
- },
- {
   "date": "2026-11-17",
   "from": "stable",
   "genre": "tech-house",
@@ -3043,5 +2966,103 @@
   "genre": "electro",
   "name": "Electro",
   "to": "stable"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "tech-house",
+  "name": "Tech House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "future-house",
+  "name": "Future House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "funky-house",
+  "name": "Funky House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "latin-house",
+  "name": "Latin House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "slap-house",
+  "name": "Slap House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "jackin-house",
+  "name": "Jackin House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "declining",
+  "genre": "afro-tech",
+  "name": "Afro Tech",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "emerging",
+  "genre": "schranz",
+  "name": "Schranz",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "trance",
+  "name": "Trance",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "breakbeat",
+  "name": "Breakbeat",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "two-step",
+  "name": "2-Step Garage",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "electro",
+  "name": "Electro",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-17",
+  "from": "stable",
+  "genre": "indie-dance",
+  "name": "Indie Dance",
+  "to": "declining"
  }
 ]
