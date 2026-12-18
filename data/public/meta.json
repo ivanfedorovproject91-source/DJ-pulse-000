@@ -2,10 +2,10 @@
  "counts": {
   "genres": 114,
   "news": 40,
-  "releases": 396,
+  "releases": 387,
   "tracks": 0
  },
- "data_date": "2026-12-17",
+ "data_date": "2026-12-18",
  "demo": false,
  "errors": [
   "lastfm House: HTTP 403 от ws.audioscrobbler.com: {\"message\":\"Pro Required - The owner of this API key must have an active Pro subscription to call this method\",\"error\":33}",
@@ -49,8 +49,8 @@
   "lastfm Hypnotic Techno: HTTP 403 от ws.audioscrobbler.com: {\"message\":\"Pro Required - The owner of this API key must have an active Pro subscription to call this method\",\"error\":33}",
   "lastfm Raw Techno: HTTP 403 от ws.audioscrobbler.com: {\"message\":\"Pro Required - The owner of this API key must have an active Pro subscription to call this method\",\"error\":33}"
  ],
- "generated_at": "2026-12-17T11:14:12Z",
- "history_days_max": 406,
+ "generated_at": "2026-12-18T10:46:56Z",
+ "history_days_max": 407,
  "notes": [
   "Melodic House: статья «Progressive house» уже занята жанром Progressive House — тренд не считается",
   "Bass House: нет отдельной статьи в Wikipedia — тренд не считается",

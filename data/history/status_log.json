@@ -1,117 +1,5 @@
 [
  {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "tech-house",
-  "name": "Tech House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-17",
-  "from": "declining",
-  "genre": "organic-house",
-  "name": "Organic House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "future-house",
-  "name": "Future House",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-17",
-  "from": "declining",
-  "genre": "latin-house",
-  "name": "Latin House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-17",
-  "from": "declining",
-  "genre": "schranz",
-  "name": "Schranz",
-  "to": "stable"
- },
- {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "uplifting-trance",
-  "name": "Uplifting Trance",
-  "to": "rising"
- },
- {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "psytrance",
-  "name": "Psytrance",
-  "to": "rising"
- },
- {
-  "date": "2026-11-17",
-  "from": "declining",
-  "genre": "goa-trance",
-  "name": "Goa Trance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "tech-trance",
-  "name": "Tech Trance",
-  "to": "rising"
- },
- {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "liquid-funk",
-  "name": "Liquid Funk",
-  "to": "declining"
- },
- {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "uk-bass",
-  "name": "UK Bass",
-  "to": "declining"
- },
- {
-  "date": "2026-11-17",
-  "from": "rising",
-  "genre": "hardcore",
-  "name": "Hardcore / Gabber",
-  "to": "stable"
- },
- {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "eurodance",
-  "name": "Eurodance",
-  "to": "rising"
- },
- {
-  "date": "2026-11-17",
-  "from": "rising",
-  "genre": "indie-dance",
-  "name": "Indie Dance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-17",
-  "from": "stable",
-  "genre": "gqom",
-  "name": "Gqom",
-  "to": "rising"
- },
- {
-  "date": "2026-11-17",
-  "from": "rising",
-  "genre": "phonk",
-  "name": "Phonk",
-  "to": "stable"
- },
- {
   "date": "2026-11-18",
   "from": "rising",
   "genre": "tech-house",
@@ -3064,5 +2952,75 @@
   "genre": "indie-dance",
   "name": "Indie Dance",
   "to": "declining"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "declining",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "declining",
+  "genre": "tribal-house",
+  "name": "Tribal House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "declining",
+  "genre": "latin-house",
+  "name": "Latin House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "stable",
+  "genre": "melodic-techno",
+  "name": "Melodic Techno",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "stable",
+  "genre": "goa-trance",
+  "name": "Goa Trance",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "stable",
+  "genre": "techstep",
+  "name": "Techstep",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "declining",
+  "genre": "eurodance",
+  "name": "Eurodance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "stable",
+  "genre": "leftfield",
+  "name": "Leftfield",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "stable",
+  "genre": "amapiano",
+  "name": "Amapiano",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-18",
+  "from": "declining",
+  "genre": "baile-funk",
+  "name": "Baile Funk",
+  "to": "stable"
  }
 ]
