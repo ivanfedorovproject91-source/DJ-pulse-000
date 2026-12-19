@@ -1,110 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "from": "rising",
-  "genre": "tech-house",
-  "name": "Tech House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-18",
-  "from": "stable",
-  "genre": "afro-house",
-  "name": "Afro House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-18",
-  "from": "stable",
-  "genre": "chicago-house",
-  "name": "Chicago House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-18",
-  "from": "stable",
-  "genre": "electro-house",
-  "name": "Electro House",
-  "to": "declining"
- },
- {
-  "date": "2026-11-18",
-  "from": "emerging",
-  "genre": "future-house",
-  "name": "Future House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-18",
-  "from": "declining",
-  "genre": "afro-tech",
-  "name": "Afro Tech",
-  "to": "stable"
- },
- {
-  "date": "2026-11-18",
-  "from": "rising",
-  "genre": "industrial-techno",
-  "name": "Industrial Techno",
-  "to": "stable"
- },
- {
-  "date": "2026-11-18",
-  "from": "stable",
-  "genre": "schranz",
-  "name": "Schranz",
-  "to": "rising"
- },
- {
-  "date": "2026-11-18",
-  "from": "rising",
-  "genre": "psytrance",
-  "name": "Psytrance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-18",
-  "from": "rising",
-  "genre": "tech-trance",
-  "name": "Tech Trance",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-18",
-  "from": "declining",
-  "genre": "liquid-funk",
-  "name": "Liquid Funk",
-  "to": "stable"
- },
- {
-  "date": "2026-11-18",
-  "from": "rising",
-  "genre": "uk-garage",
-  "name": "UK Garage",
-  "to": "stable"
- },
- {
-  "date": "2026-11-18",
-  "from": "declining",
-  "genre": "hard-bounce",
-  "name": "Hard Bounce",
-  "to": "stable"
- },
- {
-  "date": "2026-11-18",
-  "from": "stable",
-  "genre": "italo-dance",
-  "name": "Italo Dance",
-  "to": "declining"
- },
- {
-  "date": "2026-11-18",
-  "from": "stable",
-  "genre": "leftfield",
-  "name": "Leftfield",
-  "to": "rising"
- },
- {
   "date": "2026-11-19",
   "from": "rising",
   "genre": "afro-house",
@@ -3022,5 +2917,89 @@
   "genre": "baile-funk",
   "name": "Baile Funk",
   "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "declining",
+  "genre": "chicago-house",
+  "name": "Chicago House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "rising",
+  "genre": "french-house",
+  "name": "French House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "declining",
+  "genre": "jackin-house",
+  "name": "Jackin House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "stable",
+  "genre": "schranz",
+  "name": "Schranz",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "declining",
+  "genre": "goa-trance",
+  "name": "Goa Trance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "declining",
+  "genre": "two-step",
+  "name": "2-Step Garage",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "stable",
+  "genre": "hardstyle",
+  "name": "Hardstyle",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "stable",
+  "genre": "hard-bounce",
+  "name": "Hard Bounce",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "declining",
+  "genre": "hands-up",
+  "name": "Hands Up",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "declining",
+  "genre": "lo-fi-house",
+  "name": "Lo-Fi House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "declining",
+  "genre": "indie-dance",
+  "name": "Indie Dance",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-19",
+  "from": "stable",
+  "genre": "baile-funk",
+  "name": "Baile Funk",
+  "to": "declining"
  }
 ]
