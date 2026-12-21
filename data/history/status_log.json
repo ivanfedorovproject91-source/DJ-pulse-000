@@ -1,89 +1,5 @@
 [
  {
-  "date": "2026-11-20",
-  "from": "stable",
-  "genre": "house",
-  "name": "House",
-  "to": "rising"
- },
- {
-  "date": "2026-11-20",
-  "from": "stable",
-  "genre": "afro-tech",
-  "name": "Afro Tech",
-  "to": "declining"
- },
- {
-  "date": "2026-11-20",
-  "from": "stable",
-  "genre": "melodic-techno",
-  "name": "Melodic Techno",
-  "to": "declining"
- },
- {
-  "date": "2026-11-20",
-  "from": "rising",
-  "genre": "schranz",
-  "name": "Schranz",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-20",
-  "from": "stable",
-  "genre": "acid-techno",
-  "name": "Acid Techno",
-  "to": "declining"
- },
- {
-  "date": "2026-11-20",
-  "from": "rising",
-  "genre": "two-step",
-  "name": "2-Step Garage",
-  "to": "stable"
- },
- {
-  "date": "2026-11-20",
-  "from": "rising",
-  "genre": "techstep",
-  "name": "Techstep",
-  "to": "stable"
- },
- {
-  "date": "2026-11-20",
-  "from": "stable",
-  "genre": "uk-bass",
-  "name": "UK Bass",
-  "to": "declining"
- },
- {
-  "date": "2026-11-20",
-  "from": "stable",
-  "genre": "hard-bounce",
-  "name": "Hard Bounce",
-  "to": "declining"
- },
- {
-  "date": "2026-11-20",
-  "from": "stable",
-  "genre": "hands-up",
-  "name": "Hands Up",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-20",
-  "from": "stable",
-  "genre": "lo-fi-house",
-  "name": "Lo-Fi House",
-  "to": "declining"
- },
- {
-  "date": "2026-11-20",
-  "from": "rising",
-  "genre": "gqom",
-  "name": "Gqom",
-  "to": "stable"
- },
- {
   "date": "2026-11-21",
   "from": "declining",
   "genre": "progressive-house",
@@ -3000,6 +2916,118 @@
   "from": "declining",
   "genre": "baile-funk",
   "name": "Baile Funk",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "declining",
+  "genre": "organic-house",
+  "name": "Organic House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "declining",
+  "genre": "slap-house",
+  "name": "Slap House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "stable",
+  "genre": "minimal-house",
+  "name": "Minimal House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "stable",
+  "genre": "jackin-house",
+  "name": "Jackin House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "stable",
+  "genre": "garage-house",
+  "name": "Garage House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "stable",
+  "genre": "afro-tech",
+  "name": "Afro Tech",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "declining",
+  "genre": "techstep",
+  "name": "Techstep",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "stable",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "rising",
+  "genre": "hardstyle",
+  "name": "Hardstyle",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "declining",
+  "genre": "frenchcore",
+  "name": "Frenchcore",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "rising",
+  "genre": "hard-bounce",
+  "name": "Hard Bounce",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "declining",
+  "genre": "hands-up",
+  "name": "Hands Up",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "stable",
+  "genre": "chillout",
+  "name": "Chillout",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "stable",
+  "genre": "breakcore",
+  "name": "Breakcore",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "declining",
+  "genre": "leftfield",
+  "name": "Leftfield",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-21",
+  "from": "declining",
+  "genre": "amapiano",
+  "name": "Amapiano",
   "to": "stable"
  }
 ]
