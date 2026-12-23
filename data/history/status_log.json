@@ -1,68 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "from": "stable",
-  "genre": "melodic-techno",
-  "name": "Melodic Techno",
-  "to": "declining"
- },
- {
-  "date": "2026-11-22",
-  "from": "rising",
-  "genre": "minimal-deep-tech",
-  "name": "Minimal / Deep Tech",
-  "to": "stable"
- },
- {
-  "date": "2026-11-22",
-  "from": "stable",
-  "genre": "uplifting-trance",
-  "name": "Uplifting Trance",
-  "to": "rising"
- },
- {
-  "date": "2026-11-22",
-  "from": "stable",
-  "genre": "dream-trance",
-  "name": "Dream Trance",
-  "to": "rising"
- },
- {
-  "date": "2026-11-22",
-  "from": "declining",
-  "genre": "hardstyle",
-  "name": "Hardstyle",
-  "to": "stable"
- },
- {
-  "date": "2026-11-22",
-  "from": "stable",
-  "genre": "frenchcore",
-  "name": "Frenchcore",
-  "to": "rising"
- },
- {
-  "date": "2026-11-22",
-  "from": "declining",
-  "genre": "italo-dance",
-  "name": "Italo Dance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-22",
-  "from": "stable",
-  "genre": "breakcore",
-  "name": "Breakcore",
-  "to": "rising"
- },
- {
-  "date": "2026-11-22",
-  "from": "stable",
-  "genre": "phonk",
-  "name": "Phonk",
-  "to": "declining"
- },
- {
   "date": "2026-11-23",
   "from": "stable",
   "genre": "afro-house",
@@ -3029,5 +2966,124 @@
   "genre": "breakcore",
   "name": "Breakcore",
   "to": "stable"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "declining",
+  "genre": "chicago-house",
+  "name": "Chicago House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "future-house",
+  "name": "Future House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "rising",
+  "genre": "funky-house",
+  "name": "Funky House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "dub-techno",
+  "name": "Dub Techno",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "hard-trance",
+  "name": "Hard Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "liquid-funk",
+  "name": "Liquid Funk",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "declining",
+  "genre": "neurofunk",
+  "name": "Neurofunk",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "dubstep",
+  "name": "Dubstep",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "trap-edm",
+  "name": "Trap (EDM)",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "declining",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "declining",
+  "genre": "hands-up",
+  "name": "Hands Up",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "declining",
+  "genre": "italo-disco",
+  "name": "Italo Disco",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "declining",
+  "genre": "balearic",
+  "name": "Balearic Beat",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "rising",
+  "genre": "italo-dance",
+  "name": "Italo Dance",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "ambient",
+  "name": "Ambient",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "breakcore",
+  "name": "Breakcore",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-23",
+  "from": "stable",
+  "genre": "indie-dance",
+  "name": "Indie Dance",
+  "to": "declining"
  }
 ]
