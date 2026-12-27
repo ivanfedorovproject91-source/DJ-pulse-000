@@ -1,124 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "from": "emerging",
-  "genre": "organic-house",
-  "name": "Organic House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-26",
-  "from": "declining",
-  "genre": "future-house",
-  "name": "Future House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-26",
-  "from": "stable",
-  "genre": "brazilian-bass",
-  "name": "Brazilian Bass",
-  "to": "declining"
- },
- {
-  "date": "2026-11-26",
-  "from": "emerging",
-  "genre": "slap-house",
-  "name": "Slap House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-26",
-  "from": "stable",
-  "genre": "minimal-house",
-  "name": "Minimal House",
-  "to": "declining"
- },
- {
-  "date": "2026-11-26",
-  "from": "stable",
-  "genre": "minimal-deep-tech",
-  "name": "Minimal / Deep Tech",
-  "to": "declining"
- },
- {
-  "date": "2026-11-26",
-  "from": "emerging",
-  "genre": "detroit-techno",
-  "name": "Detroit Techno",
-  "to": "stable"
- },
- {
-  "date": "2026-11-26",
-  "from": "emerging",
-  "genre": "schranz",
-  "name": "Schranz",
-  "to": "rising"
- },
- {
-  "date": "2026-11-26",
-  "from": "declining",
-  "genre": "uplifting-trance",
-  "name": "Uplifting Trance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-26",
-  "from": "declining",
-  "genre": "hard-trance",
-  "name": "Hard Trance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-26",
-  "from": "emerging",
-  "genre": "dream-trance",
-  "name": "Dream Trance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-26",
-  "from": "stable",
-  "genre": "future-garage",
-  "name": "Future Garage",
-  "to": "rising"
- },
- {
-  "date": "2026-11-26",
-  "from": "stable",
-  "genre": "techstep",
-  "name": "Techstep",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-26",
-  "from": "declining",
-  "genre": "uk-bass",
-  "name": "UK Bass",
-  "to": "stable"
- },
- {
-  "date": "2026-11-26",
-  "from": "stable",
-  "genre": "disco",
-  "name": "Disco",
-  "to": "declining"
- },
- {
-  "date": "2026-11-26",
-  "from": "stable",
-  "genre": "indie-dance",
-  "name": "Indie Dance",
-  "to": "rising"
- },
- {
-  "date": "2026-11-26",
-  "from": "stable",
-  "genre": "gqom",
-  "name": "Gqom",
-  "to": "declining"
- },
- {
   "date": "2026-11-27",
   "from": "declining",
   "genre": "minimal-house",
@@ -3015,5 +2896,131 @@
   "genre": "indie-dance",
   "name": "Indie Dance",
   "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "deep-house",
+  "name": "Deep House",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "rising",
+  "genre": "future-house",
+  "name": "Future House",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "declining",
+  "genre": "melodic-techno",
+  "name": "Melodic Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "industrial-techno",
+  "name": "Industrial Techno",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "declining",
+  "genre": "acid-techno",
+  "name": "Acid Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "goa-trance",
+  "name": "Goa Trance",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "tech-trance",
+  "name": "Tech Trance",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "dream-trance",
+  "name": "Dream Trance",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "neurofunk",
+  "name": "Neurofunk",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "two-step",
+  "name": "2-Step Garage",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "rising",
+  "genre": "trap-edm",
+  "name": "Trap (EDM)",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "frenchcore",
+  "name": "Frenchcore",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "nu-disco",
+  "name": "Nu-Disco",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "balearic",
+  "name": "Balearic Beat",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "stable",
+  "genre": "chillout",
+  "name": "Chillout",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "declining",
+  "genre": "trip-hop",
+  "name": "Trip Hop",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-27",
+  "from": "declining",
+  "genre": "indie-dance",
+  "name": "Indie Dance",
+  "to": "stable"
  }
 ]
