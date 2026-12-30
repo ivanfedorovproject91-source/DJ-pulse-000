@@ -1,124 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "from": "rising",
-  "genre": "deep-house",
-  "name": "Deep House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-29",
-  "from": "stable",
-  "genre": "progressive-house",
-  "name": "Progressive House",
-  "to": "declining"
- },
- {
-  "date": "2026-11-29",
-  "from": "emerging",
-  "genre": "organic-house",
-  "name": "Organic House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-29",
-  "from": "declining",
-  "genre": "funky-house",
-  "name": "Funky House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-29",
-  "from": "rising",
-  "genre": "french-house",
-  "name": "French House",
-  "to": "stable"
- },
- {
-  "date": "2026-11-29",
-  "from": "rising",
-  "genre": "afro-tech",
-  "name": "Afro Tech",
-  "to": "stable"
- },
- {
-  "date": "2026-11-29",
-  "from": "stable",
-  "genre": "techno",
-  "name": "Techno",
-  "to": "rising"
- },
- {
-  "date": "2026-11-29",
-  "from": "stable",
-  "genre": "jungle",
-  "name": "Jungle",
-  "to": "rising"
- },
- {
-  "date": "2026-11-29",
-  "from": "stable",
-  "genre": "uk-garage",
-  "name": "UK Garage",
-  "to": "declining"
- },
- {
-  "date": "2026-11-29",
-  "from": "rising",
-  "genre": "two-step",
-  "name": "2-Step Garage",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-29",
-  "from": "rising",
-  "genre": "future-garage",
-  "name": "Future Garage",
-  "to": "emerging"
- },
- {
-  "date": "2026-11-29",
-  "from": "stable",
-  "genre": "trap-edm",
-  "name": "Trap (EDM)",
-  "to": "declining"
- },
- {
-  "date": "2026-11-29",
-  "from": "declining",
-  "genre": "happy-hardcore",
-  "name": "Happy Hardcore",
-  "to": "stable"
- },
- {
-  "date": "2026-11-29",
-  "from": "stable",
-  "genre": "hard-bounce",
-  "name": "Hard Bounce",
-  "to": "rising"
- },
- {
-  "date": "2026-11-29",
-  "from": "rising",
-  "genre": "nu-disco",
-  "name": "Nu-Disco",
-  "to": "stable"
- },
- {
-  "date": "2026-11-29",
-  "from": "rising",
-  "genre": "indie-dance",
-  "name": "Indie Dance",
-  "to": "stable"
- },
- {
-  "date": "2026-11-29",
-  "from": "declining",
-  "genre": "gqom",
-  "name": "Gqom",
-  "to": "stable"
- },
- {
   "date": "2026-11-30",
   "from": "stable",
   "genre": "future-house",
@@ -3029,5 +2910,124 @@
   "genre": "breakcore",
   "name": "Breakcore",
   "to": "declining"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "declining",
+  "genre": "organic-house",
+  "name": "Organic House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "big-room-house",
+  "name": "Big Room House",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "declining",
+  "genre": "slap-house",
+  "name": "Slap House",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "afro-tech",
+  "name": "Afro Tech",
+  "to": "emerging"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "declining",
+  "genre": "melodic-techno",
+  "name": "Melodic Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "declining",
+  "genre": "industrial-techno",
+  "name": "Industrial Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "hard-trance",
+  "name": "Hard Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "emerging",
+  "genre": "trap-edm",
+  "name": "Trap (EDM)",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "speed-garage",
+  "name": "Speed Garage",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "emerging",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "jersey-club",
+  "name": "Jersey Club",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "emerging",
+  "genre": "hardstyle",
+  "name": "Hardstyle",
+  "to": "stable"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "hard-bounce",
+  "name": "Hard Bounce",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "hands-up",
+  "name": "Hands Up",
+  "to": "rising"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "nu-disco",
+  "name": "Nu-Disco",
+  "to": "declining"
+ },
+ {
+  "date": "2026-12-30",
+  "from": "stable",
+  "genre": "chillout",
+  "name": "Chillout",
+  "to": "rising"
  }
 ]
