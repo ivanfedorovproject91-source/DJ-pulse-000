@@ -1,110 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "from": "declining",
-  "genre": "progressive-house",
-  "name": "Progressive House",
-  "to": "stable"
- },
- {
-  "date": "2026-12-01",
-  "from": "stable",
-  "genre": "afro-house",
-  "name": "Afro House",
-  "to": "declining"
- },
- {
-  "date": "2026-12-01",
-  "from": "stable",
-  "genre": "afro-tech",
-  "name": "Afro Tech",
-  "to": "declining"
- },
- {
-  "date": "2026-12-01",
-  "from": "stable",
-  "genre": "industrial-techno",
-  "name": "Industrial Techno",
-  "to": "declining"
- },
- {
-  "date": "2026-12-01",
-  "from": "rising",
-  "genre": "dub-techno",
-  "name": "Dub Techno",
-  "to": "stable"
- },
- {
-  "date": "2026-12-01",
-  "from": "declining",
-  "genre": "acid-techno",
-  "name": "Acid Techno",
-  "to": "stable"
- },
- {
-  "date": "2026-12-01",
-  "from": "declining",
-  "genre": "psytrance",
-  "name": "Psytrance",
-  "to": "stable"
- },
- {
-  "date": "2026-12-01",
-  "from": "declining",
-  "genre": "goa-trance",
-  "name": "Goa Trance",
-  "to": "stable"
- },
- {
-  "date": "2026-12-01",
-  "from": "stable",
-  "genre": "trap-edm",
-  "name": "Trap (EDM)",
-  "to": "declining"
- },
- {
-  "date": "2026-12-01",
-  "from": "rising",
-  "genre": "techstep",
-  "name": "Techstep",
-  "to": "stable"
- },
- {
-  "date": "2026-12-01",
-  "from": "stable",
-  "genre": "uk-bass",
-  "name": "UK Bass",
-  "to": "rising"
- },
- {
-  "date": "2026-12-01",
-  "from": "stable",
-  "genre": "hands-up",
-  "name": "Hands Up",
-  "to": "emerging"
- },
- {
-  "date": "2026-12-01",
-  "from": "rising",
-  "genre": "nu-disco",
-  "name": "Nu-Disco",
-  "to": "stable"
- },
- {
-  "date": "2026-12-01",
-  "from": "declining",
-  "genre": "eurodance",
-  "name": "Eurodance",
-  "to": "stable"
- },
- {
-  "date": "2026-12-01",
-  "from": "declining",
-  "genre": "gqom",
-  "name": "Gqom",
-  "to": "stable"
- },
- {
   "date": "2026-12-03",
   "from": "declining",
   "genre": "afro-house",
@@ -3056,6 +2951,209 @@
   "from": "stable",
   "genre": "indie-dance",
   "name": "Indie Dance",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "stable",
+  "genre": "tech-house",
+  "name": "Tech House",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "emerging",
+  "genre": "afro-house",
+  "name": "Afro House",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "acid-house",
+  "name": "Acid House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "electro-house",
+  "name": "Electro House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "emerging",
+  "genre": "future-house",
+  "name": "Future House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "stable",
+  "genre": "tribal-house",
+  "name": "Tribal House",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "rising",
+  "genre": "big-room-house",
+  "name": "Big Room House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "garage-house",
+  "name": "Garage House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "techno",
+  "name": "Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "detroit-techno",
+  "name": "Detroit Techno",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "ebm",
+  "name": "EBM / Dark Electro",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "trance",
+  "name": "Trance",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "stable",
+  "genre": "goa-trance",
+  "name": "Goa Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "stable",
+  "genre": "hard-trance",
+  "name": "Hard Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "dream-trance",
+  "name": "Dream Trance",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "drum-and-bass",
+  "name": "Drum & Bass",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "jungle",
+  "name": "Jungle",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "dubstep",
+  "name": "Dubstep",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "future-bass",
+  "name": "Future Bass",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "stable",
+  "genre": "uk-bass",
+  "name": "UK Bass",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "nu-disco",
+  "name": "Nu-Disco",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "electro",
+  "name": "Electro",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "synthwave",
+  "name": "Synthwave",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "italo-dance",
+  "name": "Italo Dance",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "declining",
+  "genre": "electronica",
+  "name": "Electronica",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "rising",
+  "genre": "chillout",
+  "name": "Chillout",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "stable",
+  "genre": "lo-fi-house",
+  "name": "Lo-Fi House",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "stable",
+  "genre": "baile-funk",
+  "name": "Baile Funk",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-01",
+  "from": "stable",
+  "genre": "hyperpop",
+  "name": "Hyperpop",
   "to": "declining"
  }
 ]
