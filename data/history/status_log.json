@@ -3155,5 +3155,173 @@
   "genre": "hyperpop",
   "name": "Hyperpop",
   "to": "declining"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "house",
+  "name": "House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "tech-house",
+  "name": "Tech House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "progressive-house",
+  "name": "Progressive House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "chicago-house",
+  "name": "Chicago House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "tribal-house",
+  "name": "Tribal House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "french-house",
+  "name": "French House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "minimal-house",
+  "name": "Minimal House",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "jackin-house",
+  "name": "Jackin House",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "melodic-techno",
+  "name": "Melodic Techno",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "industrial-techno",
+  "name": "Industrial Techno",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "schranz",
+  "name": "Schranz",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "rising",
+  "genre": "hard-trance",
+  "name": "Hard Trance",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "neurofunk",
+  "name": "Neurofunk",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "uk-garage",
+  "name": "UK Garage",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "two-step",
+  "name": "2-Step Garage",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "grime",
+  "name": "Grime",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "trap-edm",
+  "name": "Trap (EDM)",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "speed-garage",
+  "name": "Speed Garage",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "hardcore",
+  "name": "Hardcore / Gabber",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "emerging",
+  "genre": "frenchcore",
+  "name": "Frenchcore",
+  "to": "rising"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "declining",
+  "genre": "electroclash",
+  "name": "Electroclash",
+  "to": "stable"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "italo-dance",
+  "name": "Italo Dance",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "downtempo",
+  "name": "Downtempo",
+  "to": "declining"
+ },
+ {
+  "date": "2027-01-02",
+  "from": "stable",
+  "genre": "electronica",
+  "name": "Electronica",
+  "to": "declining"
  }
 ]
